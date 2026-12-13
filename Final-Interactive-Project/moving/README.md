@@ -1,6 +1,8 @@
 PROJECT TITLE: THE EASY GAME
 
-Link to project Hosted from GitHub: 
+Link to project Hosted from GitHub: https://remus-tifrea.github.io/Moving-ma1805/Final-Interactive-Project/moving
+
+Candidate Number: 101129084
 
 Description of Porject:
 
